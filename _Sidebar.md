@@ -7,6 +7,7 @@
     * [Payment Methods](./Payment-Methods)
     * [Recommendation](./recommendation)
     * [Search](./search)
+    * [Purchase Ticket](./Purchase-Ticket)
     * [My Tickets](./tickets)
     * [Hosting](./hosting)
     	* [Create Event](./create-event)
