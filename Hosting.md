@@ -5,6 +5,7 @@ A large part of OpenEvent is of-course hosting events. Anyone who has an account
 ### Table of Contents
 
   * [Create Event](./create-event)
+  * [Event Config](./event-config)
   * [Banking](./banking)
   * [Promos](./promos)
   * [Verifying Tickets](./verify-ticket)
