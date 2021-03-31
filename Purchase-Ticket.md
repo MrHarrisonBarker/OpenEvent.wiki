@@ -1,0 +1,1 @@
+To purchase a ticket you must first login or [create an account](./Create-Account). You must then add an address to your account (this will be used as a billing address) on the [user settings](./User-Settings) page.
