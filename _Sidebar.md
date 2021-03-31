@@ -4,7 +4,7 @@
     * [Create Account](./Create-account)
     * [User Settings](./User-Settings)
     * [Explore](./explore)
-    * [Payment Methods](./payment)
+    * [Payment Methods](./Payment-Methods)
     * [Recommendation](./recommendation)
     * [Search](./search)
     * [My Tickets](./tickets)
