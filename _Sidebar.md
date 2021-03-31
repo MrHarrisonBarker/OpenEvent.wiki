@@ -2,7 +2,7 @@
   * [API Reference](./API-Reference)
   * [User Guide](./User-Guide)
     * [Create Account](./create-account)
-    * [Account Preferences](./ccount-pref)
+    * [User Settings](./ccount-pref)
     * [Explore](./explore)
     * [Payment Methods](./payment)
     * [Recommendation](./recommendation)
