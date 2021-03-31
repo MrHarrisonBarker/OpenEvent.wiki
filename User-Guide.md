@@ -8,7 +8,7 @@ At OpenEvent we believe in the use of data specifically user analytics to enhanc
 ### Table of Contents
 
 * [Create Account](./create-account)
-* [Account Preferences](./account-pref)
+* [User Settings](./account-pref)
 * [Explore](./explore)
 * [Payment Methods](./gpayment)
 * [Recommendation](./recommendation)
