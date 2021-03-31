@@ -11,6 +11,7 @@
     * [My Tickets](./tickets)
     * [Hosting](./hosting)
     	* [Create Event](./create-event)
+        * [Event Config](./event-config)
     	* [Banking](./banking)
     	* [Promos](./promos)
     	* [Verifying Tickets](./verify-ticket)
