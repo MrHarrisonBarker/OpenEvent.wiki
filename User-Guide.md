@@ -10,7 +10,7 @@ At OpenEvent we believe in the use of data specifically user analytics to enhanc
 * [Create Account](./create-account)
 * [User Settings](./account-pref)
 * [Explore](./explore)
-* [Payment Methods](./gpayment)
+* [Payment Methods](./payment)
 * [Recommendation](./recommendation)
 * [Search](./search)
 * [My Tickets](./tickets)
