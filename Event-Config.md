@@ -5,3 +5,7 @@ This page can be access by clicking your avatar in the top right then press **Yo
 Select the event you want to configure and click settings.
 
 ![https://i.imgur.com/IyAyNeL.gif](https://i.imgur.com/IyAyNeL.gif)
+
+Then update any information then click **Save**
+
+![https://i.imgur.com/MeNxzSG.gif](https://i.imgur.com/MeNxzSG.gif)
