@@ -2,6 +2,8 @@
 
 Welcome to the OpenEvent user guide, here you'll find information on how to interact with this application.
 
+http://openevent.azurewebsites.net/
+
 OpenEvent is an open and free event ticketing and discovery platform made to expand the reach and the empowerment of smaller events.
 At OpenEvent we believe in the use of data specifically user analytics to enhance and benefit everyone, we collect this data with the users consent and aim to be completely open will all users data accessible right on the account page!
 
