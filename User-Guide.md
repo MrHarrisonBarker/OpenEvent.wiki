@@ -5,6 +5,26 @@ Welcome to the OpenEvent user guide, here you'll find information on how to inte
 OpenEvent is an open and free event ticketing and discovery platform made to expand the reach and the empowerment of smaller events.
 At OpenEvent we believe in the use of data specifically user analytics to enhance and benefit everyone, we collect this data with the users consent and aim to be completely open will all users data accessible right on the account page!
 
+## Stripe test card and bank account
+
+Stripe is setup in test mode so you have to use test values.
+
+### Debit Card
+**4000058260000005**
+
+expiry any date in the future
+
+security code any three digits
+
+***
+
+### Bank Account
+Account number -> **00012345**
+
+Sort code -> **108800**
+
+***
+
 ### Table of Contents
 
 * [Create Account](./create-account)
