@@ -1,6 +1,4 @@
-  * [Home](./Home)
-  * [API Reference](./API-Reference)
-  * [User Guide](./User-Guide)
+ * [User Guide](./User-Guide)
     * [Create Account](./Create-account)
     * [User Settings](./User-Settings)
     * [Explore](./explore)
