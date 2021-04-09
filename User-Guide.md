@@ -25,6 +25,16 @@ Sort code -> **108800**
 
 ***
 
+### Test User
+
+There is a test user created on startup you can use
+
+**Email** -> test@test.co.uk
+
+**Password** -> Password@1
+
+***
+
 ### Table of Contents
 
 * [Create Account](./create-account)
